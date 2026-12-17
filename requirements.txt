@@ -1,6 +1,6 @@
 opencv-python>=4.9.0
 mediapipe>=0.10.14
-numpy>=1.26.0
+numpy>=1.27.0
 streamlit>=1.35.0
 pandas>=2.2.0
 openpyxl>=3.1.2
