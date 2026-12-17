@@ -149,7 +149,7 @@ BOLT_ZONES = [
 
 TARGET_ANTICLOCKWISE_DEG = 160.0
 CLOCKWISE_FAULT_DEG = -75.0
-CYCLE_TIMEOUT_SEC = 20.0
+CYCLE_TIMEOUT_SEC = 30.0
 PINCH_DIST_THRESHOLD = 0.09
 
 use_aruco_tracking = True
@@ -157,7 +157,7 @@ marker_detected = False
 current_bolt_idx = 0
 prev_angle = None
 cycle_status = "IN PROGRESS"
-cycle_reason = "Follow sequence: Bolt 1 -> 2 -> 3"
+cycle_reason = "Follow sequence: Bolt 1 -> Bolt 2 -> Bolt 3"
 status_color = (0, 255, 255)
 cycle_start_time = time.time()
 cycle_logged = False
