@@ -1,0 +1,27 @@
+# Python bytecode & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+
+# Local SQLite database & evidence snapshots
+*.db
+*.sqlite
+*.sqlite3
+defaulter_snapshots/
+
+# Auto-downloaded MediaPipe model & generated test markers
+*.task
+aruco_marker_*.png
+
+# Exported supervisor reports
+*.xlsx
+*.csv
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
